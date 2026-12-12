@@ -43,7 +43,7 @@
     "prepublishOnly": "node scripts/check-publish.mjs"
   },
   "dependencies": {
-    "@dichovsky/testrail-api-client": "10.0.0",
+    "@dichovsky/testrail-api-client": "10.1.0",
     "@modelcontextprotocol/server": "2.4.0",
     "zod": "4.6.7"
   },
